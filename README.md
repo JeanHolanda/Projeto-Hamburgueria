@@ -2,7 +2,7 @@
 
 A dynamic burger ordering interface focused on practicing JavaScript array methods and DOM manipulation in real-world scenarios.
 
-🔗 **Live Demo:** https://jeanholanda.github.io/burger-shop/
+🔗 **Live Demo:** [Burger Shop](https://jeanholanda.github.io/burger-shop/)
 
 ---
 
